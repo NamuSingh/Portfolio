@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aarohi Milan Kumar Singh - Portfolio</title>
+    <style>
+        :root {
+            --primary-color: #2563eb; /* Blue */
+            --secondary-color: #f8fafc; /* Light gray/white */
+            --text-color: #1f2937; /* Dark gray/black */
+            --accent-color: #e0f2fe; /* Light blue */
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            color: var(--text-color);
+            background-color: var(--secondary-color);
+            line-height: 1.6;
+        }
+
+        /* Hero Section */
+        .hero {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .hero h2 {
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+        }
+
+        /* Sections */
+        section {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+
+        section h2 {
+            font-size: 2rem;
+            text-align: center;
+            margin-bottom: 40px;
+            color: var(--primary-color);
+        }
+
+        /* About Me */
+        .about p {
+            font-size: 1.1rem;
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        /* Skills */
+        .skills {
+            background-color: white;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .skill-item {
+            background-color: var(--accent-color);
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        /* Projects */
+        .projects .project {
+            background-color: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .project h3 {
+            color: var(--primary-color);
+            margin-bottom: 10px;
+        }
+
+        /* Education */
+        .education {
+            background-color: white;
+            text-align: center;
+        }
+
+        /* Achievements */
+        .achievements .achievement {
+            background-color: var(--accent-color);
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        /* Contact */
+        .contact {
+            background-color: var(--primary-color);
+            color: white;
+            text-align: center;
+        }
+
+        .contact p {
+            margin: 10px 0;
+        }
+
+        .contact a {
+            color: white;
+            text-decoration: underline;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #1f2937;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+            .hero h2 {
+                font-size: 1.2rem;
+            }
+            .hero p {
+                font-size: 1rem;
+            }
+            section {
+                padding: 40px 20px;
+            }
+            .skills-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Aarohi Milan Kumar Singh<br>
+        B.Tech Computer Science Student specializing in AI & ML</h1>
+        <p>Aspiring Innovator in Technology | Building the Future with Code</p>
+    </section>
+
+    <!-- About Me Section -->
+    <section class="about">
+        <h2>About Me</h2>
+        <p>I am focused on learning and developing new technical and professional skills. My goal is to continuously expand my knowledge base and gain hands-on experience in real-world projects. I aim to strengthen my problem-solving abilities, improve teamwork and communication skills, and build a strong foundation for my future career in technology.</p>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills">
+        <h2>Skills</h2>
+        <div class="skills-grid">
+            <div class="skill-item">
+                <h3>Data Structures and Algorithms</h3>
+            </div>
+            <div class="skill-item">
+                <h3>Web Development</h3>
+            </div>
+            <div class="skill-item">
+                <h3>Ethical Hacking</h3>
+            </div>
+            <div class="skill-item">
+                <h3>Artificial Intelligence and Machine Learning</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects">
+        <h2>Projects</h2>
+        <div class="project">
+            <h3>Dictionary App</h3>
+            <p>Developed a responsive web-based dictionary using HTML, CSS, and JavaScript integrated with a dictionary API. The app allows users to search for word meanings, pronunciations, and examples dynamically.</p>
+            <p><strong>Key Features:</strong> Real-time search, user-friendly interface, and API integration.</p>
+        </div>
+        <div class="project">
+            <h3>Ice Cream Animation Project</h3>
+            <p>Created a fun and visually engaging animated ice cream design using HTML, CSS animations, and JavaScript. The project demonstrates creativity and mastery of front-end animations and design principles.</p>
+            <p><strong>Key Features:</strong> Smooth animations, color transitions, and interactive effects.</p>
+        </div>
+        <div class="project">
+            <h3>Expense Tracker</h3>
+            <p>Built a functional Expense Tracker web app using HTML, CSS, and JavaScript to manage daily expenses efficiently. The app allows users to add, edit, and delete transactions while dynamically updating total balance.</p>
+            <p><strong>Key Features:</strong> Real-time balance updates, responsive UI, and local data storage.</p>
+        </div>
+        <div class="project">
+            <h3>Color Mancer (Animation Project)</h3>
+            <p>Designed a creative Color Mancer web animation project showcasing dynamic color effects and motion transitions. Built using HTML, CSS, and JavaScript, it highlights strong skills in front-end design and animation control.</p>
+            <p><strong>Key Features:</strong> Animated visuals, smooth transitions, and custom color palette control.</p>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="education">
+        <h2>Education</h2>
+        <h3>JSPM University</h3>
+        <p>B.Tech in Computer Science</p>
+        <p>Year: 2024 - 2028</p>
+    </section>
+
+    <!-- Achievements / Certifications Section -->
+    <section class="achievements">
+        <h2>Achievements / Certifications</h2>
+        <div class="achievement">
+            <h3>Oracle Certification</h3>
+            <p>Completed professional training from Oracle to enhance technical knowledge and programming skills.</p>
+        </div>
+        <div class="achievement">
+            <h3>Google AI & ML Virtual Internship</h3>
+            <p>Successfully completed a virtual internship focused on Artificial Intelligence and Machine Learning concepts and applications.</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact">
+        <h2>Contact</h2>
+        <p><strong>Email:</strong> aarohi.singh0976@gmail.com</p>
+        <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/aarohi-singh-379799333" target="_blank">www.linkedin.com/in/aarohi-singh-379799333</a></p>
+        <p><strong>GitHub:</strong> <a href="https://github.com/NamuSingh" target="_blank">https://github.com/NamuSingh</a></p>
+        <p><strong>Contact No:</strong> 9695083184</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2023 Aarohi Milan Kumar Singh. All rights reserved.</p>
+    </footer>
+
+    <!-- Optional JavaScript for interactivity (e.g., smooth scrolling) -->
+    <script>
+        // Example: Smooth scroll to sections (optional enhancement)
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
